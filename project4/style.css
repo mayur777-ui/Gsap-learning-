@@ -1,0 +1,57 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Satoshi Bold / Black
+Modern, clean, geometr;
+
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background:black;
+}
+
+.page1, .page3{
+    width: 100%;
+    height: 100%;
+}
+.page2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.move{
+    background: rgb(250, 255, 104);
+    width: 100%;
+    display: flex;
+    padding: 3vw;
+    overflow-x: hidden;
+
+}
+
+.marqe{
+    flex-shrink:0 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+    padding: 0 1.5vw;
+    font-size: 2vw; 
+    transform: translateX(-100%); 
+}
+
+.marqe h1{
+    height: 70px;
+}
+.marqe img{
+    height: 4.5vw;
+} 
